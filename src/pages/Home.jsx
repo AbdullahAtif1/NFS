@@ -60,12 +60,12 @@ const Home = () => {
 
   const handleUnlock = (e) => {
     e.preventDefault();
-    if (accessCode.toUpperCase() === 'NFS2026') {
+    if (accessCode.toUpperCase() === 'NSF2026') {
       setIsUnlocked(true); 
       setShowModal(false); 
       setError('');
     } else { 
-      setError('Invalid Code. Try "NFS2026"'); 
+      setError('Invalid Code. Try "NSF2026"'); 
     }
   };
 
